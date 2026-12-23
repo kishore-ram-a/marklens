@@ -3,3 +3,4 @@ data/
 logs/
 new.py
 __pycache__
+artifacts/

@@ -27,7 +27,7 @@ class DataIngestion:
     def initiate_data_ingestion(self):
         logging.info("Entered the data ingestion method")
         try:
-            data_path = PROJECT_ROOT / "notebook" / "data" / "stud.csv"
+            data_path = PROJECT_ROOT / "notebooks" / "data" / "stud.csv"
             df = pd.read_csv(data_path)
             logging.info("Read the dataset")
 
@@ -59,4 +59,4 @@ class DataIngestion:
 
 if __name__ == "__main__":
     obj = DataIngestion()
-    obj.initiate_data_ingestion
+    obj.initiate_data_ingestion()
